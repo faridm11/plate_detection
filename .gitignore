@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Models and weights
+*.pt
+*.onnx
+*.engine
+*.trt
+
+# Datasets
+dataset/
+datasets/
+data/
+roboflow_dataset/
+*.zip
+
+# Training outputs
+runs/
+wandb/
+*.log
+
+# Test files are now included in GitHub for demonstration
+# Both images and videos are tracked for showcasing model performance
+
+# Videos: Keep only compressed versions
+test_videos/*.mp4
+test_videos/*.avi
+!test_videos/*compressed*
+
+# Large files
+roboflow_dataset.zip
+roboflow.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.cache
+labels.cache

@@ -1,0 +1,9 @@
+# Clean License Plate Dataset - 10k Images
+path: dataset
+train: train/images  
+val: valid/images
+test: test/images
+
+# Classes
+nc: 1  # number of classes
+names: ['license_plate']  # class names
